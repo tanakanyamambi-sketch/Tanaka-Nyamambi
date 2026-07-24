@@ -1,0 +1,6 @@
+{
+  "name": "MedStack",
+  "description": "Medication & supplement stack builder with RxNav interaction checking, daily adherence checklist, and PDF export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
